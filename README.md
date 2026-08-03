@@ -4,10 +4,6 @@ A vibrant and purposeful theme family for the [Zed](https://zed.dev) editor.
 * vibrant: saturated color choices and an unapologetic feel
 * purposeful: functionality-focused design and consistent ANSI colors
 
-Themes:
-* innovation light & premonition dark: paired themes with a seamless light/dark mode transition
-* prophecy light & legion dark: bold variations that embrace creative expression
-
 ## Previews
 ### :microscope: Innovation <kbd>light</kbd> · :candle: Premonition <kbd>dark</kbd>
 Paired themes with a seamless light/dark mode transition
