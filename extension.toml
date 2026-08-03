@@ -4,4 +4,4 @@ version = "0.0.1"
 schema_version = 1
 authors = ["Travis Vanderstad <t.vanderstad@gmail.com>"]
 description = "💎 Vibrant and purposeful theme family"
-repository = "https://github.com/tvanderstad/mnemonic-zed"
+repository = "https://github.com/mnemonic-theme/zed"
