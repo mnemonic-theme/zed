@@ -687,32 +687,32 @@
           {
             "cursor": "#67E4B6",
             "background": "#67E4B6",
-            "selection": "#67E4B640"
+            "selection": "#67E4B620"
           },
           {
             "cursor": "#66B2FF",
             "background": "#66B2FF",
-            "selection": "#66B2FF40"
+            "selection": "#66B2FF20"
           },
           {
             "cursor": "#6EECF7",
             "background": "#6EECF7",
-            "selection": "#6EECF740"
+            "selection": "#6EECF720"
           },
           {
             "cursor": "#AC8CD9",
             "background": "#AC8CD9",
-            "selection": "#AC8CD940"
+            "selection": "#AC8CD920"
           },
           {
             "cursor": "#FFDB70",
             "background": "#FFDB70",
-            "selection": "#FFDB7040"
+            "selection": "#FFDB7020"
           },
           {
             "cursor": "#FF6680",
             "background": "#FF6680",
-            "selection": "#FF668040"
+            "selection": "#FF668020"
           }
         ],
         "syntax": {
@@ -959,32 +959,32 @@
           {
             "cursor": "#6EECF7",
             "background": "#6EECF7",
-            "selection": "#6EECF740"
+            "selection": "#6EECF720"
           },
           {
             "cursor": "#67E4B6",
             "background": "#67E4B6",
-            "selection": "#67E4B640"
+            "selection": "#67E4B620"
           },
           {
             "cursor": "#66B2FF",
             "background": "#66B2FF",
-            "selection": "#66B2FF40"
+            "selection": "#66B2FF20"
           },
           {
             "cursor": "#AC8CD9",
             "background": "#AC8CD9",
-            "selection": "#AC8CD940"
+            "selection": "#AC8CD920"
           },
           {
             "cursor": "#FFDB70",
             "background": "#FFDB70",
-            "selection": "#FFDB7040"
+            "selection": "#FFDB7020"
           },
           {
             "cursor": "#FF6680",
             "background": "#FF6680",
-            "selection": "#FF668040"
+            "selection": "#FF668020"
           }
         ],
         "syntax": {
